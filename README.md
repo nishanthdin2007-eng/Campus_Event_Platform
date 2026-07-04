@@ -37,6 +37,5 @@ A simple full-stack web application for managing campus events. Users can add, v
    ```bash
    npm start
    ```
-4. Open the app in your browser:
-   - Visit `http://localhost:5000`
+
 
