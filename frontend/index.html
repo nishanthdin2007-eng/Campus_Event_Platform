@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Campus Events Platform</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Campus Events</h1>
+
+    <form id="eventForm" class="event-form">
+      <input type="text" name="title" placeholder="Event title" required>
+      <input type="text" name="description" placeholder="Description" required>
+      <input type="date" name="date" required>
+      <input type="time" name="time" required>
+      <input type="text" name="venue" placeholder="Venue" required>
+      <input type="text" name="category" placeholder="Category" required>
+      <input type="text" name="organiser" placeholder="Organiser" required>
+      <button type="submit">Add Event</button>
+    </form>
+
+    <h2>Upcoming Events</h2>
+    <div id="eventsList" class="events-list"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
